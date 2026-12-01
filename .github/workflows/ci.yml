@@ -39,6 +39,8 @@ jobs:
 
       #run tests using pytest framework
       - name: Run Automated tests
+        env:
+          PYTHONPATH: ${{ github.workspace }}/model-retraining
         run: |
           python -m pytest -v
 
